@@ -1,6 +1,6 @@
 # Hi 👋, I'm Siva Kamatham
 
-## Electronics and Communication Engineering Graduate | MERN Stack Developer
+## Electronics and Communication Engineering Graduate | MERN Stack Developer | Python Developer
 
 I am an ECE graduate passionate about Full Stack Web Development. I enjoy building scalable web applications using the MERN stack and continuously improving my problem-solving skills through coding.
 
