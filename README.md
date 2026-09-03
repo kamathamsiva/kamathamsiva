@@ -1,6 +1,6 @@
 # Hi 👋, I'm Siva Kamatham
 
-## Electronics and Communication Engineering Graduate | MERN Stack Developer | Python Developer
+## Electronics and Communication Engineering Graduate | MERN Stack Developer | Python Automation Testing
 
 I am an ECE graduate passionate about Full Stack Web Development. I enjoy building scalable web applications using the MERN stack and continuously improving my problem-solving skills through coding.
 
@@ -18,7 +18,6 @@ I am an ECE graduate passionate about Full Stack Web Development. I enjoy buildi
 ## 💻 Tech Stack
 
 ### Languages
-- Java
 - Python
 - JavaScript
 - SQL
@@ -42,7 +41,13 @@ I am an ECE graduate passionate about Full Stack Web Development. I enjoy buildi
 - GitHub
 - VS Code
 - Postman
-
+- 
+**Testing QA**: UI Automation Testing, Smoke, Sanity, Regression Testing, SDLC/STLC, Bug Life Cycle, Jira,
+Software Testing Life Cycle
+**Language**: Python
+**Databases**:SQL Server, Linux
+**Automation Tools**: Selenium web Drivers, Git, GitHub, PyTest,SeleniBDD
+**API Testing**: Postman
 ---
 
 ## 📌 Projects
